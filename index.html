@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b20">
+<meta name="description" content="ALNEXT — نصمم ونطوّر متاجر ومواقع إلكترونية عصرية تساعد مشروعك على النمو.">
+<title>ALNEXT | واجهتك الرقمية تبدأ من هنا</title>
+<style>
+:root{--bg:#070b20;--panel:#0d1532;--panel2:#101d40;--blue:#39b8ff;--cyan:#55e5ff;--purple:#9168ff;--text:#f4f7ff;--muted:#a6b2d1;--line:rgba(142,170,255,.16);--grad:linear-gradient(110deg,#39c5ff 0%,#6d83ff 48%,#a66bff 100%);--shadow:0 20px 70px rgba(29,92,255,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.container{width:min(1140px,calc(100% - 40px));margin:auto}.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;z-index:-2;content:"";background-image:radial-gradient(1px 1px at 20px 30px,#fff 98%,transparent),radial-gradient(1px 1px at 120px 80px,#72cfff 98%,transparent),radial-gradient(1px 1px at 240px 160px,#fff 98%,transparent),radial-gradient(2px 2px at 80% 30%,#8d7cff 98%,transparent);background-size:290px 220px;opacity:.35}.stars:before{transform:translate(90px,120px);opacity:.35}.stars:after{transform:translate(-60px,40px);opacity:.25}.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.2;pointer-events:none;z-index:-1}.orb.one{width:360px;height:360px;background:#315cff;top:80px;right:-160px}.orb.two{width:400px;height:400px;background:#842cff;top:550px;left:-220px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,32,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:900;letter-spacing:1px;direction:ltr}.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.logo small{display:block;font-size:9px;letter-spacing:4px;color:#8394c3;text-align:left;margin-top:-8px}.navlinks{display:flex;gap:28px;color:#c2cce5;font-size:14px}.navlinks a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:12px;background:var(--grad);color:white;font-weight:800;border:0;box-shadow:0 8px 30px rgba(73,124,255,.25);transition:.25s;cursor:pointer}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 38px rgba(73,124,255,.4)}.btn.ghost{background:rgba(255,255,255,.04);border:1px solid rgba(112,165,255,.35);box-shadow:none}.btn.small{padding:9px 15px;font-size:13px}
+.hero{padding:95px 0 90px;position:relative}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(89,186,255,.25);background:rgba(52,151,255,.08);padding:7px 13px;border-radius:99px;color:#8edbff;font-size:12px}.pulse{width:7px;height:7px;border-radius:50%;background:#4be6ff;box-shadow:0 0 14px #4be6ff}.hero h1{font-size:clamp(36px,5vw,62px);line-height:1.25;margin:22px 0 16px;font-weight:900}.gradient{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.trust{display:flex;gap:20px;flex-wrap:wrap;color:#8797bd;font-size:12px;margin-top:28px}.trust span:before{content:"✦";color:var(--cyan);margin-left:7px}
+.visual{min-height:430px;position:relative;display:grid;place-items:center}.glow-ring{position:absolute;width:340px;height:340px;border:1px solid rgba(91,161,255,.22);border-radius:50%;box-shadow:0 0 80px rgba(77,111,255,.12),inset 0 0 70px rgba(77,111,255,.08)}.mockup{position:relative;width:min(440px,100%);background:linear-gradient(145deg,rgba(20,34,75,.97),rgba(9,16,42,.98));border:1px solid rgba(116,166,255,.35);border-radius:22px;padding:16px;box-shadow:0 25px 90px rgba(0,0,0,.45),0 0 55px rgba(68,112,255,.18);transform:rotate(-3deg);animation:float 6s ease-in-out infinite}.mock-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#5b79bd}.mock-brand{font-size:12px;color:#b7c9ff;direction:ltr}.mock-body{display:grid;grid-template-columns:85px 1fr;gap:12px;padding-top:14px}.mock-side{background:#0a1230;border-radius:10px;padding:12px 7px}.mock-side b{display:block;height:6px;background:#263b70;border-radius:5px;margin:12px 0}.mock-side b:first-child{background:#477aff;width:80%}.mock-content{min-width:0}.mock-banner{background:linear-gradient(110deg,#174c9c,#5534a0);border-radius:12px;padding:17px;margin-bottom:12px}.mock-banner small{color:#c1e8ff}.mock-banner strong{display:block;font-size:19px}.mock-products{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.product{background:#121f46;border:1px solid rgba(125,165,255,.12);border-radius:9px;padding:7px}.product .pic{height:60px;border-radius:6px;background:linear-gradient(135deg,#2a83c7,#6d4cb9);margin-bottom:7px}.product:nth-child(2) .pic{background:linear-gradient(135deg,#483eaa,#b35cbb)}.product:nth-child(3) .pic{background:linear-gradient(135deg,#177e91,#3c63b7)}.product i{display:block;height:5px;border-radius:5px;background:#52658e;margin:5px 0}.float-card{position:absolute;background:rgba(13,24,57,.94);border:1px solid rgba(89,184,255,.3);padding:12px 16px;border-radius:13px;box-shadow:var(--shadow);font-size:12px;animation:float 5s ease-in-out infinite}.float-card strong{display:block;color:#70dcff;font-size:17px}.fc1{top:40px;right:-5px}.fc2{bottom:35px;left:-5px;animation-delay:-2s}@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-13px) rotate(-1deg)}}
+section{padding:82px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font-size:clamp(27px,4vw,40px);margin:8px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(17,30,67,.92),rgba(10,17,43,.95));border:1px solid var(--line);border-radius:18px;padding:25px;transition:.25s;position:relative;overflow:hidden}.card:hover{transform:translateY(-6px);border-color:rgba(85,190,255,.5);box-shadow:var(--shadow)}.iconbox{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(49,173,255,.2),rgba(147,89,255,.2));border:1px solid rgba(106,167,255,.25);font-size:23px}.card h3{margin:15px 0 7px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{border-radius:18px;overflow:hidden;background:#0e1838;border:1px solid var(--line)}.project-screen{height:205px;padding:15px;background:radial-gradient(circle at 50% 10%,#264b96,#0b1230 68%);display:flex;align-items:center;justify-content:center}.screen-ui{width:82%;height:155px;border-radius:10px;background:#f6f8ff;padding:10px;box-shadow:0 10px 35px #02061788;transform:rotate(-2deg)}.screen-head{height:17px;background:#182d60;border-radius:4px;margin-bottom:9px}.screen-hero{height:53px;border-radius:5px;background:linear-gradient(100deg,#368cf2,#8b5ce8);margin-bottom:8px}.screen-row{display:flex;gap:6px}.screen-row i{height:45px;flex:1;border-radius:4px;background:#dce6f8}.project:nth-child(2) .screen-hero{background:linear-gradient(100deg,#1e9a9c,#3869cf)}.project:nth-child(3) .screen-hero{background:linear-gradient(100deg,#ec8b55,#b44c91)}.project-info{padding:17px}.project-info h3{margin:0 0 4px;font-size:16px}.project-info p{margin:0;color:var(--muted);font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px 18px;border:1px solid var(--line);background:rgba(14,24,57,.72);border-radius:16px}.num{font-size:13px;color:#6ad7ff;letter-spacing:2px}.step h3{font-size:17px;margin:10px 0 5px}.step p{color:var(--muted);font-size:13px;margin:0}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.price-card{background:linear-gradient(145deg,#101b40,#0b1230);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}.price-card.featured{border-color:#7d83ff;box-shadow:0 0 45px rgba(111,95,255,.16)}.tag{display:inline-block;background:rgba(103,127,255,.16);color:#aabaff;padding:5px 10px;border-radius:99px;font-size:11px}.price-card h3{margin:12px 0 5px}.price{font-size:27px;font-weight:900;margin:12px 0}.price small{font-size:12px;color:var(--muted);font-weight:400}.price-card ul{padding:0 18px 0 0;color:#c1cbe2;font-size:13px;min-height:145px}.price-card li{margin:8px 0}.price-card .btn{width:100%}
+.faq{max-width:820px;margin:auto}.faq details{background:rgba(14,24,57,.8);border:1px solid var(--line);border-radius:13px;padding:16px 19px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700}.faq details p{color:var(--muted);font-size:14px;margin-bottom:0}
+.contact-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}.contact-info,.contact-form{background:linear-gradient(145deg,#111e46,#0b1230);border:1px solid var(--line);border-radius:20px;padding:27px}.contact-info p{color:var(--muted)}.contact-item{padding:13px 0;border-bottom:1px solid var(--line);color:#c8d5f2;font-size:14px}.contact-form label{display:block;font-size:13px;color:#cbd5ed;margin:12px 0 6px}.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:12px 13px;border:1px solid rgba(130,160,225,.22);border-radius:10px;background:#09122d;color:white;outline:none}.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{border-color:#58baff;box-shadow:0 0 0 3px rgba(58,158,255,.1)}.contact-form textarea{min-height:105px;resize:vertical}.contact-form .btn{width:100%;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#8594b8;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-row b{color:#dce8ff}.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero{padding-top:65px}.visual{min-height:370px}.cards,.portfolio,.pricing{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.contact-wrap{grid-template-columns:1fr}.navlinks{gap:14px;font-size:12px}}
+@media(max-width:600px){.container{width:min(100% - 28px,1140px)}.nav{height:68px}.navlinks{display:none;position:absolute;top:68px;right:0;left:0;padding:18px;background:#0b1230;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero h1{font-size:37px}.hero p{font-size:15px}.visual{min-height:310px}.glow-ring{width:260px;height:260px}.mockup{padding:11px}.float-card{font-size:10px;padding:8px 11px}.fc1{right:0;top:12px}.fc2{left:0;bottom:5px}section{padding:62px 0}.cards,.portfolio,.pricing,.steps{grid-template-columns:1fr}.project-screen{height:190px}.price-card ul{min-height:0}.footer-row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="stars"></div><div class="orb one"></div><div class="orb two"></div>
+<header><div class="container nav">
+<a class="logo" href="#home"><span>ALNEXT</span><small>DIGITAL SOLUTIONS</small></a>
+<nav class="navlinks" id="navlinks"><a href="#services">خدماتنا</a><a href="#work">نماذج أعمال</a><a href="#steps">كيف نعمل</a><a href="#pricing">الباقات</a><a href="#faq">الأسئلة</a></nav>
+<a class="btn small" href="#contact">اطلب موقعك</a><button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="container hero-grid">
+<div class="reveal">
+<div class="eyebrow"><i class="pulse"></i> نبني حضورك الرقمي من الصفر</div>
+<h1>مشروعك يستحق<br><span class="gradient">واجهة رقمية أقوى</span></h1>
+<p>نحوّل فكرتك إلى موقع أو متجر إلكتروني احترافي، سريع ومتوافق مع الهاتف. أنت ركّز على تجارتك، ونحن نهتم بواجهتك على الإنترنت.</p>
+<div class="hero-actions"><a class="btn" href="#contact">ابدأ مشروعك الآن <span>←</span></a><a class="btn ghost" href="#work">اكتشف نماذجنا</a></div>
+<div class="trust"><span>تصميم متجاوب</span><span>تجربة سهلة</span><span>تواصل مباشر</span></div>
+</div>
+<div class="visual reveal"><div class="glow-ring"></div>
+<div class="mockup"><div class="mock-top"><div class="dots"><i></i><i></i><i></i></div><div class="mock-brand">YOUR STORE / ALNEXT</div></div>
+<div class="mock-body"><aside class="mock-side"><b></b><b></b><b></b><b></b><b></b></aside><div class="mock-content"><div class="mock-banner"><small>متجرك الإلكتروني</small><strong>تسوّق بسهولة ✦</strong></div><div class="mock-products"><div class="product"><div class="pic"></div><i></i><i style="width:55%"></i></div><div class="product"><div class="pic"></div><i></i><i style="width:55%"></i></div><div class="product"><div class="pic"></div><i></i><i style="width:55%"></i></div></div></div></div></div>
+<div class="float-card fc1">واجهة عصرية<strong>100% Responsive</strong></div><div class="float-card fc2">فكرتك ← موقعك<strong>ALNEXT ✦</strong></div>
+</div>
+</div></section>
+<section id="services"><div class="container"><div class="section-head reveal"><div class="eyebrow">ماذا نقدم؟</div><h2>حلول رقمية تخدم <span class="gradient">تجارتك</span></h2><p>من أول صفحة إلى متجر متكامل، نختار الحل المناسب لطبيعة نشاطك وأهدافك.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="iconbox">🛍️</div><h3>متاجر إلكترونية</h3><p>عرض منتجاتك بطريقة منظمة، صفحات منتجات واضحة، وسلة أو طلبات مباشرة عبر واتساب حسب احتياجك.</p></article>
+<article class="card reveal"><div class="iconbox">🌐</div><h3>مواقع تعريفية</h3><p>موقع احترافي يعرّف بنشاطك وخدماتك ويمنح عملاءك طريقة سهلة للتواصل معك.</p></article>
+<article class="card reveal"><div class="iconbox">⚡</div><h3>تطوير وتخصيص</h3><p>نعدّل التصميم والمحتوى والألوان بما يناسب هوية مشروعك، مع تجربة واضحة على الهاتف والحاسوب.</p></article>
+</div></div></section>
+<section id="work"><div class="container"><div class="section-head reveal"><div class="eyebrow">أفكار قابلة للتنفيذ</div><h2>نماذج واجهات <span class="gradient">لمجالات مختلفة</span></h2><p>هذه معاينات توضيحية لاتجاهات التصميم، وليست مشاريع لعملاء سابقين.</p></div>
+<div class="portfolio">
+<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>متجر الأزياء</h3><p>واجهة أنيقة لعرض الملابس والإكسسوارات.</p></div></article>
+<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>متجر الإلكترونيات</h3><p>تنظيم المنتجات والمواصفات والعروض.</p></div></article>
+<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>موقع شركة خدمات</h3><p>تعريف بالنشاط والخدمات وطرق التواصل.</p></div></article>
+</div></div></section>
+<section id="steps"><div class="container"><div class="section-head reveal"><div class="eyebrow">خطوات بسيطة</div><h2>من الفكرة إلى <span class="gradient">الإطلاق</span></h2><p>مسار واضح حتى تعرف ما الذي سيحدث في كل مرحلة.</p></div>
+<div class="steps">
+<div class="step reveal"><div class="num">01 / اكتشاف</div><h3>نفهم مشروعك</h3><p>تخبرنا بنشاطك ونوع الموقع الذي تحتاجه.</p></div>
+<div class="step reveal"><div class="num">02 / تخطيط</div><h3>نحدد الشكل والمحتوى</h3><p>نتفق على الصفحات والألوان والخصائص المطلوبة.</p></div>
+<div class="step reveal"><div class="num">03 / تنفيذ</div><h3>نصمم ونطوّر</h3><p>نبني الموقع ونرسل لك معاينة لمراجعتها.</p></div>
+<div class="step reveal"><div class="num">04 / تسليم</div><h3>مراجعة وإطلاق</h3><p>نعالج الملاحظات ونسلّم النسخة النهائية وفق الاتفاق.</p></div>
+</div></div></section>
+<section id="pricing"><div class="container"><div class="section-head reveal"><div class="eyebrow">باقات مرنة</div><h2>اختر نقطة <span class="gradient">البداية المناسبة</span></h2><p>الأسعار النهائية تتحدد بعد معرفة عدد الصفحات والخصائص والمحتوى المطلوب.</p></div>
+<div class="pricing">
+<article class="price-card reveal"><span class="tag">للانطلاق</span><h3>صفحة تعريفية</h3><div class="price">حسب الطلب</div><ul><li>صفحة واحدة منظمة</li><li>تعريف بالنشاط والخدمات</li><li>زر تواصل واتساب</li><li>متوافقة مع الهاتف</li></ul><a class="btn ghost" href="#contact">اطلب عرض سعر</a></article>
+<article class="price-card featured reveal"><span class="tag">الأكثر مرونة</span><h3>موقع أعمال</h3><div class="price">حسب الطلب</div><ul><li>عدة صفحات حسب الحاجة</li><li>تصميم مخصص لهوية النشاط</li><li>قسم خدمات أو معرض أعمال</li><li>نموذج تواصل وروابط اجتماعية</li></ul><a class="btn" href="#contact">اطلب عرض سعر</a></article>
+<article class="price-card reveal"><span class="tag">للتجارة</span><h3>متجر إلكتروني</h3><div class="price">حسب الطلب</div><ul><li>صفحات عرض المنتجات</li><li>تصنيفات وبحث أساسي</li><li>طلب عبر واتساب أو آلية متفق عليها</li><li>تصميم متجاوب</li></ul><a class="btn ghost" href="#contact">اطلب عرض سعر</a></article>
+</div></div></section>
+<section id="faq"><div class="container"><div class="section-head reveal"><div class="eyebrow">أسئلة شائعة</div><h2>قبل أن <span class="gradient">نبدأ</span></h2></div><div class="faq reveal">
+<details><summary>هل أحتاج إلى خبرة تقنية؟</summary><p>لا. نحتاج منك معلومات نشاطك وصورك ومحتواك المتوفر، ونرشدك لما ينقص.</p></details>
+<details><summary>هل يعمل الموقع على الهاتف؟</summary><p>نعم، نصمم الواجهات لتتكيف مع الهاتف واللوحي والحاسوب.</p></details>
+<details><summary>هل يمكن استقبال الطلبات عبر واتساب؟</summary><p>نعم، يمكن إعداد أزرار ونماذج تحول تفاصيل الطلب إلى محادثة واتساب. هذا لا يعني وجود دفع إلكتروني مدمج.</p></details>
+<details><summary>هل الاستضافة واسم النطاق داخل السعر؟</summary><p>يتم توضيح تكلفة النطاق والاستضافة بشكل منفصل أو ضمن العرض، حسب الاتفاق ونوع المشروع.</p></details>
+</div></div></section>
+<section id="contact"><div class="container"><div class="section-head reveal"><div class="eyebrow">لنبنِ شيئاً مميزاً</div><h2>احكِ لنا عن <span class="gradient">مشروعك</span></h2><p>املأ التفاصيل وسنجهز لك رسالة طلب ترسلها مباشرة عبر واتساب.</p></div>
+<div class="contact-wrap">
+<div class="contact-info reveal"><div class="logo"><span>ALNEXT</span><small>DIGITAL SOLUTIONS</small></div><h3>فكرتك تستحق أن تُرى.</h3><p>سواء كنت تبدأ من الصفر أو تريد تطوير حضورك الحالي، أرسل لنا تفاصيل بسيطة لنقترح عليك الخطوة المناسبة.</p><div class="contact-item">✦ تصميم مواقع ومتاجر إلكترونية</div><div class="contact-item">✦ تواصل مباشر وسهل</div><div class="contact-item">✦ حلول قابلة للتطوير</div></div>
+<form class="contact-form reveal" id="orderForm">
+<label for="name">الاسم أو اسم النشاط</label><input id="name" required placeholder="مثال: متجر النور">
+<label for="type">نوع المشروع</label><select id="type"><option>متجر إلكتروني</option><option>موقع تعريفي</option><option>تطوير موقع موجود</option><option>أحتاج استشارة أولاً</option></select>
+<label for="details">اشرح لنا فكرتك باختصار</label><textarea id="details" placeholder="ما الذي تبيعه أو ما الخدمات التي تقدمها؟"></textarea>
+<button class="btn" type="submit">إرسال الطلب عبر واتساب <span>↗</span></button>
+<p style="font-size:11px;color:#8292b7;margin:10px 0 0">سيتم فتح واتساب برسالة جاهزة لمراجعتها وإرسالها.</p>
+</form>
+</div></div></section>
+</main>
+<footer><div class="container footer-row"><div><b>ALNEXT</b> — حلول رقمية تنطلق بفكرتك.</div><div>© <span id="year"></span> ALNEXT. جميع الحقوق محفوظة.</div></div></footer>
+<script>
+const WHATSAPP_NUMBER="213561709383"; // استبدل X برقمك دون + أو مسافات
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('orderForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ if(WHATSAPP_NUMBER.includes('X')){alert('يرجى أولاً وضع رقم واتساب الخاص بك داخل ملف الموقع مكان 213XXXXXXXXX.');return;}
+ const name=document.getElementById('name').value.trim();
+ const type=document.getElementById('type').value;
+ const details=document.getElementById('details').value.trim();
+ const msg=`السلام عليكم، أريد الاستفسار عن خدمة من ALNEXT.%0Aالاسم/النشاط: ${encodeURIComponent(name)}%0Aنوع المشروع: ${encodeURIComponent(type)}%0Aالتفاصيل: ${encodeURIComponent(details||'أرغب في معرفة التفاصيل.')}`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,'_blank');
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
