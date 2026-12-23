@@ -21,14 +21,71 @@ section{padding:82px 0}.section-head{text-align:center;max-width:700px;margin:0 
 footer{border-top:1px solid var(--line);padding:28px 0;color:#8594b8;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-row b{color:#dce8ff}.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.show{opacity:1;transform:none}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero{padding-top:65px}.visual{min-height:370px}.cards,.portfolio,.pricing{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.contact-wrap{grid-template-columns:1fr}.navlinks{gap:14px;font-size:12px}}
 @media(max-width:600px){.container{width:min(100% - 28px,1140px)}.nav{height:68px}.navlinks{display:none;position:absolute;top:68px;right:0;left:0;padding:18px;background:#0b1230;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero h1{font-size:37px}.hero p{font-size:15px}.visual{min-height:310px}.glow-ring{width:260px;height:260px}.mockup{padding:11px}.float-card{font-size:10px;padding:8px 11px}.fc1{right:0;top:12px}.fc2{left:0;bottom:5px}section{padding:62px 0}.cards,.portfolio,.pricing,.steps{grid-template-columns:1fr}.project-screen{height:190px}.price-card ul{min-height:0}.footer-row{flex-direction:column}}
+
+.language-switch{display:flex;align-items:center;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.035)}
+.lang-btn{min-width:34px;padding:6px 8px;border:0;border-radius:8px;background:transparent;color:#aebcdd;font-size:11px;font-weight:800;cursor:pointer;transition:.2s}
+.lang-btn:hover,.lang-btn.active{background:var(--grad);color:#fff;box-shadow:0 4px 16px rgba(73,124,255,.22)}
+.scroll-progress{position:fixed;z-index:50;top:0;left:0;width:0;height:3px;background:var(--grad);box-shadow:0 0 14px rgba(85,190,255,.7)}
+.back-top{position:fixed;z-index:19;bottom:22px;left:22px;width:46px;height:46px;border:1px solid rgba(112,165,255,.35);border-radius:14px;background:rgba(13,24,57,.88);backdrop-filter:blur(12px);color:#fff;font-size:22px;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+.back-top.visible{opacity:1;visibility:visible;transform:none}.back-top:hover{background:var(--grad);transform:translateY(-4px)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:rgba(106,130,255,.4);color:#fff}
+html[dir="ltr"] body{font-family:Inter,Arial,sans-serif}
+html[dir="ltr"] .trust span:before{margin-left:0;margin-right:7px}
+html[dir="ltr"] .navlinks{direction:ltr}
+html[dir="ltr"] .price-card ul{padding:0 0 0 18px}
+html[dir="ltr"] .contact-form{text-align:left}
+html[dir="ltr"] .back-top{left:auto;right:22px}
+html[dir="ltr"] .fc1{right:auto;left:-5px}
+html[dir="ltr"] .fc2{left:auto;right:-5px}
+@media(max-width:600px){.language-switch{margin-inline-start:auto;margin-inline-end:10px}.lang-btn{min-width:30px;padding:6px}.nav>.nav-cta{display:none}.back-top{bottom:15px;left:15px;width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Conversion-focused portfolio and WhatsApp styling */
+.btn.whatsapp{background:linear-gradient(135deg,#20c96b,#0b9f50);box-shadow:0 9px 28px rgba(20,190,95,.22);color:#fff}
+.btn.whatsapp:hover{box-shadow:0 13px 34px rgba(20,190,95,.38)}
+.nav-cta.whatsapp{white-space:nowrap}
+.image-portfolio{align-items:stretch}
+.project-photo{height:230px;position:relative;overflow:hidden;background:#101d40}
+.project-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(4,9,26,.72))}
+.project-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.project:hover .project-photo img{transform:scale(1.07)}
+.photo-label{position:absolute;z-index:1;bottom:13px;left:14px;padding:5px 9px;border-radius:7px;background:rgba(5,12,31,.7);border:1px solid rgba(255,255,255,.2);font-size:10px;letter-spacing:.5px;color:#fff;direction:ltr}
+.project-info{padding:20px}
+.text-link{display:inline-flex;align-items:center;gap:8px;color:#75d8ff;font-size:13px;font-weight:800;margin-top:13px}
+.text-link:hover{color:#fff}
+.gallery-note{text-align:center;color:#8292b7;font-size:12px;margin:20px 0 0}
+.why-section{background:radial-gradient(ellipse at 50% 0,rgba(74,91,190,.13),transparent 65%)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.why-card{padding:23px 20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(17,30,67,.88),rgba(10,17,43,.9));transition:.25s}
+.why-card:hover{transform:translateY(-5px);border-color:rgba(85,190,255,.48);box-shadow:var(--shadow)}
+.why-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,rgba(49,173,255,.2),rgba(147,89,255,.2));color:#8cddff;font-size:22px}
+.why-card h3{font-size:16px;margin:13px 0 6px}.why-card p{font-size:13px;color:var(--muted);margin:0}
+.promise-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;padding:20px;border:1px solid rgba(90,170,255,.2);border-radius:16px;background:rgba(10,22,55,.65)}
+.promise-strip div{display:flex;flex-direction:column;gap:3px;text-align:center}.promise-strip strong{color:#dceaff;font-size:14px}.promise-strip span{font-size:12px;color:var(--muted)}
+.why-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:24px;padding:22px 25px;border-radius:17px;background:linear-gradient(100deg,rgba(24,75,128,.35),rgba(86,53,151,.28));border:1px solid rgba(112,165,255,.22)}
+.why-cta p{margin:0;font-weight:700}
+.whatsapp-float{position:fixed;z-index:40;bottom:22px;right:22px;display:flex;align-items:center;gap:9px;padding:11px 16px;border-radius:999px;background:linear-gradient(135deg,#20c96b,#079447);color:#fff;font-weight:800;font-size:13px;box-shadow:0 9px 28px rgba(0,0,0,.35),0 0 0 5px rgba(32,201,107,.12);transition:.25s}
+.whatsapp-float:hover{transform:translateY(-4px);box-shadow:0 13px 34px rgba(20,190,95,.35)}
+.wa-mark{width:24px;height:24px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:18px;line-height:1}
+.back-top{bottom:25px;left:22px}
+@media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.why-grid{grid-template-columns:1fr 1fr}.why-cta{align-items:stretch;flex-direction:column}.why-cta .btn{width:100%}.promise-strip{grid-template-columns:1fr;gap:13px}.project-photo{height:210px}.whatsapp-float{right:14px;bottom:14px;padding:10px 13px}.back-top{bottom:18px;left:14px;width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
-<div class="stars"></div><div class="orb one"></div><div class="orb two"></div>
+<div class="scroll-progress" id="scrollProgress"></div><div class="stars"></div><div class="orb one"></div><div class="orb two"></div>
 <header><div class="container nav">
 <a class="logo" href="#home"><span>ALNEXT</span><small>DIGITAL SOLUTIONS</small></a>
-<nav class="navlinks" id="navlinks"><a href="#services">خدماتنا</a><a href="#work">نماذج أعمال</a><a href="#steps">كيف نعمل</a><a href="#pricing">الباقات</a><a href="#faq">الأسئلة</a></nav>
-<a class="btn small" href="#contact">اطلب موقعك</a><button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+<nav class="navlinks" id="navlinks"><a href="#services">خدماتنا</a><a href="#work">نماذج أعمال</a><a href="#steps">كيف نعمل</a><a href="#solutions">الحلول</a><a href="#faq">الأسئلة</a></nav>
+<div class="language-switch" aria-label="اختيار اللغة">
+<button type="button" class="lang-btn active" data-lang="ar" aria-label="العربية">ع</button>
+<button type="button" class="lang-btn" data-lang="en" aria-label="English">EN</button>
+<button type="button" class="lang-btn" data-lang="fr" aria-label="Français">FR</button>
+</div>
+<a class="btn small nav-cta whatsapp" href="#contact">اطلب موقعك</a><button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
 </div></header>
 <main id="home">
 <section class="hero"><div class="container hero-grid">
@@ -51,12 +108,19 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8594b8;font-size:1
 <article class="card reveal"><div class="iconbox">🌐</div><h3>مواقع تعريفية</h3><p>موقع احترافي يعرّف بنشاطك وخدماتك ويمنح عملاءك طريقة سهلة للتواصل معك.</p></article>
 <article class="card reveal"><div class="iconbox">⚡</div><h3>تطوير وتخصيص</h3><p>نعدّل التصميم والمحتوى والألوان بما يناسب هوية مشروعك، مع تجربة واضحة على الهاتف والحاسوب.</p></article>
 </div></div></section>
-<section id="work"><div class="container"><div class="section-head reveal"><div class="eyebrow">أفكار قابلة للتنفيذ</div><h2>نماذج واجهات <span class="gradient">لمجالات مختلفة</span></h2><p>هذه معاينات توضيحية لاتجاهات التصميم، وليست مشاريع لعملاء سابقين.</p></div>
-<div class="portfolio">
-<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>متجر الأزياء</h3><p>واجهة أنيقة لعرض الملابس والإكسسوارات.</p></div></article>
-<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>متجر الإلكترونيات</h3><p>تنظيم المنتجات والمواصفات والعروض.</p></div></article>
-<article class="project reveal"><div class="project-screen"><div class="screen-ui"><div class="screen-head"></div><div class="screen-hero"></div><div class="screen-row"><i></i><i></i><i></i></div></div></div><div class="project-info"><h3>موقع شركة خدمات</h3><p>تعريف بالنشاط والخدمات وطرق التواصل.</p></div></article>
-</div></div></section>
+<section id="work"><div class="container"><div class="section-head reveal"><div class="eyebrow">أفكار قابلة للتنفيذ</div><h2>شاهد كيف يمكن أن يبدو <span class="gradient">مشروعك</span></h2><p>نماذج بصرية استرشادية توضّح أساليب التصميم الممكنة، وليست أعمالاً منسوبة إلى عملاء سابقين.</p></div>
+<div class="portfolio image-portfolio">
+<article class="project reveal"><div class="project-photo"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=85" alt="تصور بصري لمتجر أزياء" loading="lazy"><span class="photo-label">Fashion / E-commerce</span></div><div class="project-info"><h3>متجر أزياء عصري</h3><p>عرض أنيق للمنتجات، تصنيفات واضحة وتجربة تسوق مريحة على الهاتف.</p><a class="text-link" href="#contact">أريد تصميماً مشابهاً <span>↗</span></a>
+<a class="text-link" href="maison-elan.html" target="_blank" rel="noopener">شاهد المتجر التفاعلي <span>↗</span></a></div></article>
+<article class="project reveal"><div class="project-photo"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1000&q=85" alt="تصور بصري لمتجر إلكترونيات" loading="lazy"><span class="photo-label">Tech / Online Store</span></div><div class="project-info"><h3>متجر إلكترونيات</h3><p>واجهة منظمة للمواصفات والفئات والمنتجات مع مسار واضح للاستفسار والطلب.</p><a class="text-link" href="#contact">أريد تصميماً مشابهاً <span>↗</span></a></div></article>
+<article class="project reveal"><div class="project-photo"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="تصور بصري لموقع شركة وخدمات" loading="lazy"><span class="photo-label">Business / Corporate</span></div><div class="project-info"><h3>موقع شركة احترافي</h3><p>تعريف بالخدمات، إبراز نقاط القوة، ومسارات تواصل تساعد الزائر على اتخاذ الخطوة التالية.</p><a class="text-link" href="#contact">أريد تصميماً مشابهاً <span>↗</span></a></div></article>
+</div><p class="gallery-note">الصور للعرض الإلهامي فقط. يتم تصميم واجهة مخصصة وأصلية حسب نشاط كل عميل.</p></div></section>
+<section id="why-us" class="why-section"><div class="container"><div class="section-head reveal"><div class="eyebrow">لماذا ALNEXT؟</div><h2>ليس مجرد موقع، بل <span class="gradient">تجربة تبني الثقة</span></h2><p>نركز على ما يحتاجه زبونك فعلاً: وضوح، سهولة استخدام، وصورة احترافية لنشاطك.</p></div><div class="why-grid">
+<article class="why-card reveal"><span class="why-icon">✦</span><h3>تصميم حسب هويتك</h3><p>لا نعتمد قالباً واحداً للجميع؛ نختار الألوان والبنية بما يناسب طبيعة نشاطك وجمهورك.</p></article>
+<article class="why-card reveal"><span class="why-icon">▣</span><h3>مناسب لكل الشاشات</h3><p>واجهة تتكيف مع الهاتف واللوحي والحاسوب حتى يصل العميل إلى معلوماتك بسهولة.</p></article>
+<article class="why-card reveal"><span class="why-icon">◉</span><h3>معاينة قبل الإطلاق</h3><p>تراجع شكل الموقع ومحتواه، وتشارك ملاحظاتك قبل اعتماد النسخة النهائية وفق نطاق العمل المتفق عليه.</p></article>
+<article class="why-card reveal"><span class="why-icon">↗</span><h3>تواصل واضح ومباشر</h3><p>نشرح لك مراحل التنفيذ وما نحتاجه منك، ونبقي تفاصيل المشروع واضحة من البداية.</p></article>
+</div><div class="promise-strip reveal"><div><strong>خطوات واضحة</strong><span>من فهم الفكرة إلى التسليم</span></div><div><strong>اهتمام بالتفاصيل</strong><span>تصميم ومحتوى وتجربة استخدام</span></div><div><strong>حل قابل للتطوير</strong><span>يمكن توسيعه مع نمو نشاطك</span></div></div><div class="why-cta"><p>عندك فكرة؟ خلينا نحولوها إلى تجربة رقمية تليق بنشاطك.</p><a class="btn whatsapp" href="https://wa.me/213561709383?text=السلام%20عليكم،%20أريد%20مناقشة%20مشروعي%20مع%20ALNEXT" target="_blank" rel="noopener">تحدث معنا عبر واتساب <span>↗</span></a></div></div></section>
 <section id="steps"><div class="container"><div class="section-head reveal"><div class="eyebrow">خطوات بسيطة</div><h2>من الفكرة إلى <span class="gradient">الإطلاق</span></h2><p>مسار واضح حتى تعرف ما الذي سيحدث في كل مرحلة.</p></div>
 <div class="steps">
 <div class="step reveal"><div class="num">01 / اكتشاف</div><h3>نفهم مشروعك</h3><p>تخبرنا بنشاطك ونوع الموقع الذي تحتاجه.</p></div>
@@ -64,17 +128,17 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8594b8;font-size:1
 <div class="step reveal"><div class="num">03 / تنفيذ</div><h3>نصمم ونطوّر</h3><p>نبني الموقع ونرسل لك معاينة لمراجعتها.</p></div>
 <div class="step reveal"><div class="num">04 / تسليم</div><h3>مراجعة وإطلاق</h3><p>نعالج الملاحظات ونسلّم النسخة النهائية وفق الاتفاق.</p></div>
 </div></div></section>
-<section id="pricing"><div class="container"><div class="section-head reveal"><div class="eyebrow">باقات مرنة</div><h2>اختر نقطة <span class="gradient">البداية المناسبة</span></h2><p>الأسعار النهائية تتحدد بعد معرفة عدد الصفحات والخصائص والمحتوى المطلوب.</p></div>
-<div class="pricing">
-<article class="price-card reveal"><span class="tag">للانطلاق</span><h3>صفحة تعريفية</h3><div class="price">حسب الطلب</div><ul><li>صفحة واحدة منظمة</li><li>تعريف بالنشاط والخدمات</li><li>زر تواصل واتساب</li><li>متوافقة مع الهاتف</li></ul><a class="btn ghost" href="#contact">اطلب عرض سعر</a></article>
-<article class="price-card featured reveal"><span class="tag">الأكثر مرونة</span><h3>موقع أعمال</h3><div class="price">حسب الطلب</div><ul><li>عدة صفحات حسب الحاجة</li><li>تصميم مخصص لهوية النشاط</li><li>قسم خدمات أو معرض أعمال</li><li>نموذج تواصل وروابط اجتماعية</li></ul><a class="btn" href="#contact">اطلب عرض سعر</a></article>
-<article class="price-card reveal"><span class="tag">للتجارة</span><h3>متجر إلكتروني</h3><div class="price">حسب الطلب</div><ul><li>صفحات عرض المنتجات</li><li>تصنيفات وبحث أساسي</li><li>طلب عبر واتساب أو آلية متفق عليها</li><li>تصميم متجاوب</li></ul><a class="btn ghost" href="#contact">اطلب عرض سعر</a></article>
+<section id="solutions"><div class="container"><div class="section-head reveal"><div class="eyebrow">حلول تناسب احتياجك</div><h2>مساحة رقمية <span class="gradient">مصممة لمشروعك</span></h2><p>نبدأ بفهم أهدافك، ثم نقترح بنية وتجربة مناسبة لطبيعة نشاطك.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="iconbox">🚀</div><h3>انطلاقة رقمية</h3><p>صفحة أو موقع واضح يعرّف بنشاطك ويمنح العملاء طريقة سهلة لاكتشاف خدماتك والتواصل معك.</p></article>
+<article class="card reveal"><div class="iconbox">🏢</div><h3>حضور احترافي</h3><p>موقع متعدد الصفحات يعرض خدماتك وأعمالك ويبني صورة رقمية متناسقة لعلامتك التجارية.</p></article>
+<article class="card reveal"><div class="iconbox">🛒</div><h3>تجربة تجارة إلكترونية</h3><p>واجهة منظمة لعرض المنتجات واستقبال الطلبات، مع خصائص يتم تحديدها حسب احتياجات نشاطك.</p></article>
 </div></div></section>
 <section id="faq"><div class="container"><div class="section-head reveal"><div class="eyebrow">أسئلة شائعة</div><h2>قبل أن <span class="gradient">نبدأ</span></h2></div><div class="faq reveal">
 <details><summary>هل أحتاج إلى خبرة تقنية؟</summary><p>لا. نحتاج منك معلومات نشاطك وصورك ومحتواك المتوفر، ونرشدك لما ينقص.</p></details>
 <details><summary>هل يعمل الموقع على الهاتف؟</summary><p>نعم، نصمم الواجهات لتتكيف مع الهاتف واللوحي والحاسوب.</p></details>
 <details><summary>هل يمكن استقبال الطلبات عبر واتساب؟</summary><p>نعم، يمكن إعداد أزرار ونماذج تحول تفاصيل الطلب إلى محادثة واتساب. هذا لا يعني وجود دفع إلكتروني مدمج.</p></details>
-<details><summary>هل الاستضافة واسم النطاق داخل السعر؟</summary><p>يتم توضيح تكلفة النطاق والاستضافة بشكل منفصل أو ضمن العرض، حسب الاتفاق ونوع المشروع.</p></details>
+<details><summary>هل تشمل الخدمة الاستضافة واسم النطاق؟</summary><p>تختلف متطلبات النطاق والاستضافة حسب المشروع، ونوضح لك الخيارات المناسبة قبل الإطلاق.</p></details>
 </div></div></section>
 <section id="contact"><div class="container"><div class="section-head reveal"><div class="eyebrow">لنبنِ شيئاً مميزاً</div><h2>احكِ لنا عن <span class="gradient">مشروعك</span></h2><p>املأ التفاصيل وسنجهز لك رسالة طلب ترسلها مباشرة عبر واتساب.</p></div>
 <div class="contact-wrap">
@@ -83,28 +147,131 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8594b8;font-size:1
 <label for="name">الاسم أو اسم النشاط</label><input id="name" required placeholder="مثال: متجر النور">
 <label for="type">نوع المشروع</label><select id="type"><option>متجر إلكتروني</option><option>موقع تعريفي</option><option>تطوير موقع موجود</option><option>أحتاج استشارة أولاً</option></select>
 <label for="details">اشرح لنا فكرتك باختصار</label><textarea id="details" placeholder="ما الذي تبيعه أو ما الخدمات التي تقدمها؟"></textarea>
-<button class="btn" type="submit">إرسال الطلب عبر واتساب <span>↗</span></button>
+<button class="btn whatsapp" type="submit">إرسال الطلب عبر واتساب <span>↗</span></button>
 <p style="font-size:11px;color:#8292b7;margin:10px 0 0">سيتم فتح واتساب برسالة جاهزة لمراجعتها وإرسالها.</p>
 </form>
 </div></div></section>
 </main>
-<footer><div class="container footer-row"><div><b>ALNEXT</b> — حلول رقمية تنطلق بفكرتك.</div><div>© <span id="year"></span> ALNEXT. جميع الحقوق محفوظة.</div></div></footer>
+<a class="whatsapp-float" href="https://wa.me/213561709383?text=السلام%20عليكم،%20أريد%20الاستفسار%20عن%20خدمات%20ALNEXT" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب"><span class="wa-mark">◔</span><span class="wa-label">تحدث معنا</span></a><button class="back-top" id="backTop" aria-label="العودة إلى الأعلى">↑</button>\n<footer><div class="container footer-row"><div><b>ALNEXT</b> — حلول رقمية تنطلق بفكرتك.</div><div>© <span id="year"></span> ALNEXT. جميع الحقوق محفوظة.</div></div></footer>
+
 <script>
-const WHATSAPP_NUMBER="213561709383"; // استبدل X برقمك دون + أو مسافات
-document.getElementById('year').textContent=new Date().getFullYear();
-const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
-menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.getElementById('orderForm').addEventListener('submit',e=>{
- e.preventDefault();
- if(WHATSAPP_NUMBER.includes('X')){alert('يرجى أولاً وضع رقم واتساب الخاص بك داخل ملف الموقع مكان 213XXXXXXXXX.');return;}
- const name=document.getElementById('name').value.trim();
- const type=document.getElementById('type').value;
- const details=document.getElementById('details').value.trim();
- const msg=`السلام عليكم، أريد الاستفسار عن خدمة من ALNEXT.%0Aالاسم/النشاط: ${encodeURIComponent(name)}%0Aنوع المشروع: ${encodeURIComponent(type)}%0Aالتفاصيل: ${encodeURIComponent(details||'أرغب في معرفة التفاصيل.')}`;
- window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,'_blank');
+const WHATSAPP_NUMBER="213561709383";
+const translations = {"شاهد المتجر التفاعلي ": {"en": "View interactive store ", "fr": "Voir la boutique interactive "},"خدماتنا": {"en": "Services", "fr": "Services"}, "نماذج أعمال": {"en": "Portfolio", "fr": "Réalisations"}, "كيف نعمل": {"en": "How it works", "fr": "Notre méthode"}, "الحلول": {"en": "Solutions", "fr": "Solutions"}, "الأسئلة": {"en": "FAQ", "fr": "FAQ"}, "اطلب موقعك": {"en": "Start a project", "fr": "Lancer un projet"}, "نبني حضورك الرقمي من الصفر": {"en": "Building your digital presence from the ground up", "fr": "Construisons votre présence numérique"}, "مشروعك يستحق": {"en": "Your business deserves", "fr": "Votre projet mérite"}, "واجهة رقمية أقوى": {"en": "a stronger digital presence", "fr": "une présence digitale plus forte"}, "نحوّل فكرتك إلى موقع أو متجر إلكتروني احترافي، سريع ومتوافق مع الهاتف. أنت ركّز على تجارتك، ونحن نهتم بواجهتك على الإنترنت.": {"en": "We turn your idea into a professional, fast, mobile-friendly website or online store. Focus on your business while we take care of your online presence.", "fr": "Nous transformons votre idée en un site ou une boutique en ligne professionnelle, rapide et adaptée au mobile. Concentrez-vous sur votre activité, nous prenons soin de votre présence en ligne."}, "ابدأ مشروعك الآن ": {"en": "Start your project now ", "fr": "Démarrer votre projet "}, "اكتشف نماذجنا": {"en": "Explore our work", "fr": "Découvrir nos modèles"}, "تصميم متجاوب": {"en": "Responsive design", "fr": "Design adaptatif"}, "تجربة سهلة": {"en": "Seamless experience", "fr": "Expérience fluide"}, "تواصل مباشر": {"en": "Direct communication", "fr": "Contact direct"}, "متجرك الإلكتروني": {"en": "Your online store", "fr": "Votre boutique en ligne"}, "تسوّق بسهولة ✦": {"en": "Shop with ease ✦", "fr": "Achetez facilement ✦"}, "واجهة عصرية": {"en": "Modern interface", "fr": "Interface moderne"}, "فكرتك ← موقعك": {"en": "Your idea → your website", "fr": "Votre idée → votre site"}, "ماذا نقدم؟": {"en": "What we do", "fr": "Nos services"}, "حلول رقمية تخدم ": {"en": "Digital solutions for ", "fr": "Des solutions digitales pour "}, "تجارتك": {"en": "your business", "fr": "votre activité"}, "من أول صفحة إلى متجر متكامل، نختار الحل المناسب لطبيعة نشاطك وأهدافك.": {"en": "From a single landing page to a complete online store, we shape the right solution around your business and goals.", "fr": "D'une simple page à une boutique complète, nous concevons la solution adaptée à votre activité et à vos objectifs."}, "متاجر إلكترونية": {"en": "E-commerce stores", "fr": "Boutiques en ligne"}, "عرض منتجاتك بطريقة منظمة، صفحات منتجات واضحة، وسلة أو طلبات مباشرة عبر واتساب حسب احتياجك.": {"en": "Present your products clearly with organized product pages and a cart or direct WhatsApp orders, based on your needs.", "fr": "Présentez vos produits clairement avec des fiches organisées et un panier ou des commandes directes via WhatsApp, selon vos besoins."}, "مواقع تعريفية": {"en": "Business websites", "fr": "Sites vitrines"}, "موقع احترافي يعرّف بنشاطك وخدماتك ويمنح عملاءك طريقة سهلة للتواصل معك.": {"en": "A professional website that introduces your business and services and makes it easy for customers to reach you.", "fr": "Un site professionnel qui présente votre activité et vos services et permet à vos clients de vous contacter facilement."}, "تطوير وتخصيص": {"en": "Development & customization", "fr": "Développement & personnalisation"}, "نعدّل التصميم والمحتوى والألوان بما يناسب هوية مشروعك، مع تجربة واضحة على الهاتف والحاسوب.": {"en": "We tailor the design, content, and colors to your brand, with a clear experience on mobile and desktop.", "fr": "Nous adaptons le design, le contenu et les couleurs à votre identité, avec une expérience fluide sur mobile et ordinateur."}, "أفكار قابلة للتنفيذ": {"en": "Ideas brought to life", "fr": "Des idées concrétisées"}, "نماذج واجهات ": {"en": "Website concepts for ", "fr": "Des concepts web pour "}, "لمجالات مختلفة": {"en": "different industries", "fr": "différents secteurs"}, "هذه معاينات توضيحية لاتجاهات التصميم، وليست مشاريع لعملاء سابقين.": {"en": "These are illustrative design concepts, not projects completed for previous clients.", "fr": "Ces aperçus illustrent des pistes de design et ne sont pas des projets réalisés pour d'anciens clients."}, "متجر الأزياء": {"en": "Fashion store", "fr": "Boutique de mode"}, "واجهة أنيقة لعرض الملابس والإكسسوارات.": {"en": "An elegant storefront for clothing and accessories.", "fr": "Une vitrine élégante pour les vêtements et accessoires."}, "متجر الإلكترونيات": {"en": "Electronics store", "fr": "Boutique électronique"}, "تنظيم المنتجات والمواصفات والعروض.": {"en": "Organized products, specifications, and offers.", "fr": "Produits, caractéristiques et offres bien organisés."}, "موقع شركة خدمات": {"en": "Service company website", "fr": "Site d'une société de services"}, "تعريف بالنشاط والخدمات وطرق التواصل.": {"en": "Present your business, services, and contact options.", "fr": "Présentation de l'activité, des services et des moyens de contact."}, "خطوات بسيطة": {"en": "A simple process", "fr": "Un processus simple"}, "من الفكرة إلى ": {"en": "From idea to ", "fr": "De l'idée au "}, "الإطلاق": {"en": "launch", "fr": "lancement"}, "مسار واضح حتى تعرف ما الذي سيحدث في كل مرحلة.": {"en": "A clear roadmap so you know what to expect at every stage.", "fr": "Un parcours clair pour savoir ce qui vous attend à chaque étape."}, "01 / اكتشاف": {"en": "01 / DISCOVER", "fr": "01 / DÉCOUVERTE"}, "نفهم مشروعك": {"en": "We understand your business", "fr": "Nous comprenons votre projet"}, "تخبرنا بنشاطك ونوع الموقع الذي تحتاجه.": {"en": "Tell us about your business and the type of website you need.", "fr": "Présentez-nous votre activité et le type de site dont vous avez besoin."}, "02 / تخطيط": {"en": "02 / PLAN", "fr": "02 / PLANIFICATION"}, "نحدد الشكل والمحتوى": {"en": "We define the structure and content", "fr": "Nous définissons la structure et le contenu"}, "نتفق على الصفحات والألوان والخصائص المطلوبة.": {"en": "We agree on the pages, colors, and features required.", "fr": "Nous définissons ensemble les pages, les couleurs et les fonctionnalités."}, "03 / تنفيذ": {"en": "03 / BUILD", "fr": "03 / RÉALISATION"}, "نصمم ونطوّر": {"en": "We design and develop", "fr": "Nous concevons et développons"}, "نبني الموقع ونرسل لك معاينة لمراجعتها.": {"en": "We build the website and share a preview for your review.", "fr": "Nous créons le site et vous envoyons un aperçu pour validation."}, "04 / تسليم": {"en": "04 / DELIVERY", "fr": "04 / LIVRAISON"}, "مراجعة وإطلاق": {"en": "Review and launch", "fr": "Validation et lancement"}, "نعالج الملاحظات ونسلّم النسخة النهائية وفق الاتفاق.": {"en": "We make the agreed refinements and deliver the final version.", "fr": "Nous apportons les ajustements convenus et livrons la version finale."}, "حلول تناسب احتياجك": {"en": "Solutions for your needs", "fr": "Des solutions adaptées à vos besoins"}, "مساحة رقمية ": {"en": "A digital experience ", "fr": "Une expérience digitale "}, "مصممة لمشروعك": {"en": "designed for your business", "fr": "conçue pour votre projet"}, "نبدأ بفهم أهدافك، ثم نقترح بنية وتجربة مناسبة لطبيعة نشاطك.": {"en": "We start by understanding your goals, then recommend a structure and experience that fit your business.", "fr": "Nous commençons par comprendre vos objectifs, puis proposons une structure et une expérience adaptées à votre activité."}, "انطلاقة رقمية": {"en": "Digital launch", "fr": "Lancement digital"}, "صفحة أو موقع واضح يعرّف بنشاطك ويمنح العملاء طريقة سهلة لاكتشاف خدماتك والتواصل معك.": {"en": "A clear landing page or website that introduces your business and helps customers discover your services and contact you.", "fr": "Une page ou un site clair qui présente votre activité et permet aux clients de découvrir vos services et de vous contacter."}, "حضور احترافي": {"en": "Professional presence", "fr": "Présence professionnelle"}, "موقع متعدد الصفحات يعرض خدماتك وأعمالك ويبني صورة رقمية متناسقة لعلامتك التجارية.": {"en": "A multi-page website showcasing your services and work with a consistent brand identity.", "fr": "Un site multipage qui présente vos services et vos réalisations avec une identité de marque cohérente."}, "تجربة تجارة إلكترونية": {"en": "E-commerce experience", "fr": "Expérience e-commerce"}, "واجهة منظمة لعرض المنتجات واستقبال الطلبات، مع خصائص يتم تحديدها حسب احتياجات نشاطك.": {"en": "An organized storefront to showcase products and receive orders, with features tailored to your business.", "fr": "Une boutique organisée pour présenter vos produits et recevoir des commandes, avec des fonctionnalités adaptées à votre activité."}, "أسئلة شائعة": {"en": "Frequently asked questions", "fr": "Questions fréquentes"}, "قبل أن ": {"en": "Before we ", "fr": "Avant de "}, "نبدأ": {"en": "begin", "fr": "commencer"}, "هل أحتاج إلى خبرة تقنية؟": {"en": "Do I need technical experience?", "fr": "Ai-je besoin de compétences techniques ?"}, "لا. نحتاج منك معلومات نشاطك وصورك ومحتواك المتوفر، ونرشدك لما ينقص.": {"en": "No. We only need information about your business and any available images or content. We will guide you through the rest.", "fr": "Non. Nous avons seulement besoin d'informations sur votre activité et de vos images ou contenus disponibles. Nous vous guiderons pour le reste."}, "هل يعمل الموقع على الهاتف؟": {"en": "Will the website work on mobile?", "fr": "Le site sera-t-il adapté au mobile ?"}, "نعم، نصمم الواجهات لتتكيف مع الهاتف واللوحي والحاسوب.": {"en": "Yes. We design responsive experiences for phones, tablets, and desktops.", "fr": "Oui. Nous concevons des interfaces adaptées aux téléphones, tablettes et ordinateurs."}, "هل يمكن استقبال الطلبات عبر واتساب؟": {"en": "Can I receive orders through WhatsApp?", "fr": "Puis-je recevoir des commandes via WhatsApp ?"}, "نعم، يمكن إعداد أزرار ونماذج تحول تفاصيل الطلب إلى محادثة واتساب. هذا لا يعني وجود دفع إلكتروني مدمج.": {"en": "Yes. Buttons and forms can send order details to a WhatsApp conversation. This does not mean integrated online payment is included.", "fr": "Oui. Des boutons et formulaires peuvent transmettre les détails d'une commande dans une conversation WhatsApp. Cela ne signifie pas qu'un paiement en ligne est intégré."}, "هل تشمل الخدمة الاستضافة واسم النطاق؟": {"en": "Are hosting and a domain included?", "fr": "L'hébergement et le nom de domaine sont-ils inclus ?"}, "تختلف متطلبات النطاق والاستضافة حسب المشروع، ونوضح لك الخيارات المناسبة قبل الإطلاق.": {"en": "Domain and hosting requirements depend on the project. We explain the suitable options before launch.", "fr": "Les besoins en nom de domaine et en hébergement dépendent du projet. Nous vous présentons les options adaptées avant le lancement."}, "لنبنِ شيئاً مميزاً": {"en": "Let's build something remarkable", "fr": "Construisons quelque chose de remarquable"}, "احكِ لنا عن ": {"en": "Tell us about ", "fr": "Parlez-nous de "}, "مشروعك": {"en": "your project", "fr": "votre projet"}, "املأ التفاصيل وسنجهز لك رسالة طلب ترسلها مباشرة عبر واتساب.": {"en": "Fill in the details and we will prepare a request message for you to send through WhatsApp.", "fr": "Remplissez les informations et nous préparerons un message que vous pourrez envoyer directement sur WhatsApp."}, "فكرتك تستحق أن تُرى.": {"en": "Your idea deserves to be seen.", "fr": "Votre idée mérite d'être vue."}, "سواء كنت تبدأ من الصفر أو تريد تطوير حضورك الحالي، أرسل لنا تفاصيل بسيطة لنقترح عليك الخطوة المناسبة.": {"en": "Whether you are starting from scratch or improving your current presence, share a few details and we will suggest the right next step.", "fr": "Que vous partiez de zéro ou souhaitiez améliorer votre présence actuelle, partagez quelques détails et nous vous proposerons la bonne prochaine étape."}, "✦ تصميم مواقع ومتاجر إلكترونية": {"en": "✦ Website and online store design", "fr": "✦ Création de sites et boutiques en ligne"}, "✦ تواصل مباشر وسهل": {"en": "✦ Easy, direct communication", "fr": "✦ Communication simple et directe"}, "✦ حلول قابلة للتطوير": {"en": "✦ Scalable digital solutions", "fr": "✦ Solutions digitales évolutives"}, "الاسم أو اسم النشاط": {"en": "Your name or business name", "fr": "Votre nom ou celui de votre entreprise"}, "نوع المشروع": {"en": "Project type", "fr": "Type de projet"}, "متجر إلكتروني": {"en": "Online store", "fr": "Boutique en ligne"}, "موقع تعريفي": {"en": "Business website", "fr": "Site vitrine"}, "تطوير موقع موجود": {"en": "Improve an existing website", "fr": "Amélioration d'un site existant"}, "أحتاج استشارة أولاً": {"en": "I need a consultation first", "fr": "Je souhaite d'abord être conseillé"}, "اشرح لنا فكرتك باختصار": {"en": "Briefly describe your idea", "fr": "Décrivez brièvement votre idée"}, "إرسال الطلب عبر واتساب ": {"en": "Send request via WhatsApp ", "fr": "Envoyer la demande via WhatsApp "}, "سيتم فتح واتساب برسالة جاهزة لمراجعتها وإرسالها.": {"en": "WhatsApp will open with a prepared message for you to review and send.", "fr": "WhatsApp s'ouvrira avec un message prérempli que vous pourrez vérifier et envoyer."}, "ALNEXT — حلول رقمية تنطلق بفكرتك.": {"en": "ALNEXT — Digital solutions start with your idea.", "fr": "ALNEXT — Des solutions digitales qui partent de votre idée."}, "© ": {"en": "©", "fr": " "}, " ALNEXT. جميع الحقوق محفوظة.": {"en": " ALNEXT. All rights reserved.", "fr": " ALNEXT. Tous droits réservés."}};
+
+Object.assign(translations,{
+ "شاهد كيف يمكن أن يبدو ":{en:"See how your ",fr:"Imaginez à quoi votre "},
+ "مشروعك":{"en":"project could look","fr":"projet pourrait ressembler"},
+ "نماذج بصرية استرشادية توضّح أساليب التصميم الممكنة، وليست أعمالاً منسوبة إلى عملاء سابقين.":{"en":"Visual concept examples showing possible design directions. These are not presented as previous client projects.","fr":"Des exemples visuels présentant différentes pistes de design. Ils ne sont pas présentés comme des projets réalisés pour d'anciens clients."},
+ "متجر أزياء عصري":{"en":"Modern fashion store","fr":"Boutique de mode moderne"},
+ "عرض أنيق للمنتجات، تصنيفات واضحة وتجربة تسوق مريحة على الهاتف.":{"en":"Elegant product displays, clear categories, and a smooth mobile shopping experience.","fr":"Présentation élégante des produits, catégories claires et expérience mobile fluide."},
+ "متجر إلكترونيات":{"en":"Electronics store","fr":"Boutique high-tech"},
+ "واجهة منظمة للمواصفات والفئات والمنتجات مع مسار واضح للاستفسار والطلب.":{"en":"A structured layout for specifications, categories, and products, with a clear enquiry and ordering path.","fr":"Une interface organisée pour les caractéristiques, catégories et produits, avec un parcours clair pour les demandes et commandes."},
+ "موقع شركة احترافي":{"en":"Professional company website","fr":"Site professionnel d'entreprise"},
+ "تعريف بالخدمات، إبراز نقاط القوة، ومسارات تواصل تساعد الزائر على اتخاذ الخطوة التالية.":{"en":"Present services, highlight strengths, and guide visitors toward the next step.","fr":"Présentez vos services, mettez en avant vos atouts et guidez les visiteurs vers l'étape suivante."},
+ "أريد تصميماً مشابهاً ":{"en":"I want a similar design ","fr":"Je souhaite un design similaire "},
+ "الصور للعرض الإلهامي فقط. يتم تصميم واجهة مخصصة وأصلية حسب نشاط كل عميل.":{"en":"Images are for inspiration only. Each client receives an original design tailored to their business.","fr":"Les images sont uniquement illustratives. Chaque client bénéficie d'un design original adapté à son activité."},
+ "لماذا ALNEXT؟":{"en":"Why ALNEXT?","fr":"Pourquoi ALNEXT ?"},
+ "ليس مجرد موقع، بل ":{"en":"More than a website: ","fr":"Bien plus qu'un site : "},
+ "تجربة تبني الثقة":{"en":"an experience that builds trust","fr":"une expérience qui inspire confiance"},
+ "نركز على ما يحتاجه زبونك فعلاً: وضوح، سهولة استخدام، وصورة احترافية لنشاطك.":{"en":"We focus on what your customers need: clarity, ease of use, and a professional image for your business.","fr":"Nous nous concentrons sur les besoins de vos clients : clarté, facilité d'utilisation et image professionnelle."},
+ "تصميم حسب هويتك":{"en":"Designed around your brand","fr":"Un design à votre image"},
+ "لا نعتمد قالباً واحداً للجميع؛ نختار الألوان والبنية بما يناسب طبيعة نشاطك وجمهورك.":{"en":"We do not use one design for everyone. Colours and structure are chosen to suit your business and audience.","fr":"Nous n'utilisons pas un modèle unique. Les couleurs et la structure sont choisies selon votre activité et votre public."},
+ "مناسب لكل الشاشات":{"en":"Made for every screen","fr":"Adapté à tous les écrans"},
+ "واجهة تتكيف مع الهاتف واللوحي والحاسوب حتى يصل العميل إلى معلوماتك بسهولة.":{"en":"A responsive interface for phones, tablets, and desktops, helping customers find information easily.","fr":"Une interface adaptée aux téléphones, tablettes et ordinateurs pour faciliter l'accès aux informations."},
+ "معاينة قبل الإطلاق":{"en":"Review before launch","fr":"Validation avant lancement"},
+ "تراجع شكل الموقع ومحتواه، وتشارك ملاحظاتك قبل اعتماد النسخة النهائية وفق نطاق العمل المتفق عليه.":{"en":"Review the website's design and content, then share feedback before final approval within the agreed project scope.","fr":"Examinez le design et le contenu du site, puis partagez vos remarques avant validation finale, selon le périmètre convenu."},
+ "تواصل واضح ومباشر":{"en":"Clear, direct communication","fr":"Communication claire et directe"},
+ "نشرح لك مراحل التنفيذ وما نحتاجه منك، ونبقي تفاصيل المشروع واضحة من البداية.":{"en":"We explain each project stage and what we need from you, keeping expectations clear from the start.","fr":"Nous expliquons chaque étape et vos éléments nécessaires, avec des attentes claires dès le départ."},
+ "خطوات واضحة":{"en":"Clear process","fr":"Processus clair"},
+ "من فهم الفكرة إلى التسليم":{"en":"From idea to delivery","fr":"De l'idée à la livraison"},
+ "اهتمام بالتفاصيل":{"en":"Attention to detail","fr":"Souci du détail"},
+ "تصميم ومحتوى وتجربة استخدام":{"en":"Design, content, and user experience","fr":"Design, contenu et expérience utilisateur"},
+ "حل قابل للتطوير":{"en":"Built to evolve","fr":"Une solution évolutive"},
+ "يمكن توسيعه مع نمو نشاطك":{"en":"Can grow with your business","fr":"Évolue avec votre activité"},
+ "عندك فكرة؟ خلينا نحولوها إلى تجربة رقمية تليق بنشاطك.":{"en":"Have an idea? Let's turn it into a digital experience your business deserves.","fr":"Une idée ? Transformons-la en une expérience digitale à la hauteur de votre activité."},
+ "تحدث معنا عبر واتساب ":{"en":"Talk to us on WhatsApp ","fr":"Contactez-nous sur WhatsApp "},
+ "تحدث معنا":{"en":"Chat with us","fr":"Discuter avec nous"}
 });
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+let currentLang="ar";
+const languageButtons=[...document.querySelectorAll(".lang-btn")];
+const textWalker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+const textNodes=[];
+while(textWalker.nextNode()) textNodes.push(textWalker.currentNode);
+const originalTexts=new WeakMap();
+textNodes.forEach(node=>originalTexts.set(node,node.nodeValue));
+const originalPlaceholders=new Map([...document.querySelectorAll("[placeholder]")].map(el=>[el,el.getAttribute("placeholder")]));
+const placeholderTranslations={
+ "مثال: متجر النور":{en:"e.g. Noor Store",fr:"ex. Boutique Noor"},
+ "ما الذي تبيعه أو ما الخدمات التي تقدمها؟":{en:"What do you sell or what services do you offer?",fr:"Que vendez-vous ou quels services proposez-vous ?"}
+};
+function applyLanguage(lang){
+ currentLang=lang;
+ try{localStorage.setItem("alnext-language",lang)}catch(error){}
+ const isArabic=lang==="ar";
+ document.documentElement.lang=lang;
+ document.documentElement.dir=isArabic?"rtl":"ltr";
+ document.title=lang==="ar"?"ALNEXT | واجهتك الرقمية تبدأ من هنا":lang==="en"?"ALNEXT | Your digital presence starts here":"ALNEXT | Votre présence numérique commence ici";
+ const descriptions={
+  ar:"ALNEXT — نصمم ونطوّر متاجر ومواقع إلكترونية عصرية تساعد مشروعك على النمو.",
+  en:"ALNEXT — We design and develop modern websites and online stores to help your business grow.",
+  fr:"ALNEXT — Nous concevons des sites web et boutiques en ligne modernes pour accompagner votre croissance."
+ };
+ document.querySelector('meta[name="description"]').content=descriptions[lang];
+ textNodes.forEach(node=>{
+   const original=originalTexts.get(node);
+   const trimmed=original.trim();
+   const item=translations[trimmed];
+   if(item){
+     const leading=original.match(/^\s*/)?.[0]||"";
+     const trailing=original.match(/\s*$/)?.[0]||"";
+     node.nodeValue=leading+(isArabic?trimmed:item[lang]||trimmed)+trailing;
+   }
+ });
+ originalPlaceholders.forEach((value,el)=>{
+   el.setAttribute("placeholder",isArabic?value:(placeholderTranslations[value]?.[lang]||value));
+ });
+ document.querySelectorAll(".lang-btn").forEach(btn=>{
+   btn.classList.toggle("active",btn.dataset.lang===lang);
+   btn.setAttribute("aria-pressed",String(btn.dataset.lang===lang));
+ });
+ const menu=document.getElementById("menuBtn");
+ menu.setAttribute("aria-label",lang==="ar"?"فتح القائمة":lang==="en"?"Open menu":"Ouvrir le menu");
+}
+languageButtons.forEach(btn=>btn.addEventListener("click",()=>applyLanguage(btn.dataset.lang)));
+document.getElementById("year").textContent=new Date().getFullYear();
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navlinks");
+menuBtn.addEventListener("click",()=>nav.classList.toggle("open"));
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("name").value.trim();
+ const type=document.getElementById("type").selectedOptions[0].textContent.trim();
+ const details=document.getElementById("details").value.trim();
+ const messages={
+  ar:`السلام عليكم، أريد الاستفسار عن خدمة من ALNEXT.\nالاسم/النشاط: ${name}\nنوع المشروع: ${type}\nالتفاصيل: ${details||"أرغب في معرفة التفاصيل."}`,
+  en:`Hello, I would like to enquire about ALNEXT services.\nName/business: ${name}\nProject type: ${type}\nDetails: ${details||"I would like to know more."}`,
+  fr:`Bonjour, je souhaite obtenir des informations sur les services d'ALNEXT.\nNom/activité : ${name}\nType de projet : ${type}\nDétails : ${details||"Je souhaite en savoir plus."}`
+ };
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messages[currentLang])}`,"_blank","noopener");
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target)}
+}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+const progress=document.getElementById("scrollProgress"),backTop=document.getElementById("backTop");
+function updateScrollUI(){
+ const max=document.documentElement.scrollHeight-window.innerHeight;
+ const amount=max>0?(window.scrollY/max)*100:0;
+ progress.style.width=amount+"%";
+ backTop.classList.toggle("visible",window.scrollY>450);
+}
+window.addEventListener("scroll",updateScrollUI,{passive:true});
+updateScrollUI();
+backTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+let savedLanguage="ar";
+try{savedLanguage=localStorage.getItem("alnext-language")||"ar"}catch(error){}
+applyLanguage(["ar","en","fr"].includes(savedLanguage)?savedLanguage:"ar");
 </script>
+
 </body></html>
